@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FunEvents.Repository/FunEvents.Repository.csproj" />
+    <Project Path="src/ConsoleTester/ConsoleTester.csproj" />
+    <Project Path="src/FunEvents.Booking.Service/FunEvents.Booking.Service.csproj" />
+    <Project Path="src/FunEvents.Contracts/FunEvents.Contracts.csproj" />
+    <Project Path="src/FunEvents.Payment.Service/FunEvents.Payment.Service.csproj" />
+  </Folder>
+</Solution>
